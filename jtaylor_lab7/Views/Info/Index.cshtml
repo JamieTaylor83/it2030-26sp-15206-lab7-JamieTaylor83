@@ -1,0 +1,33 @@
+﻿@model jtaylor_lab7.Models.PersonInfo
+
+@{
+    ViewData["Title"] = "Person Info - Index";
+}
+
+<h1>Enter Person Information</h1>
+
+<form asp-controller="Info" asp-action="Results" method="post">
+    <div>
+        <label asp-for="Name">Name:</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label asp-for="Age">Age:</label>
+        <input asp-for="Age" type="number" />
+    </div>
+
+    <div>
+        <label asp-for="BirthDate">Birth Date:</label>
+        <input asp-for="BirthDate" type="date" />
+    </div>
+
+    <div>
+        <label>
+            <input type="checkbox" name="useAutomaticBinding" value="true" checked />
+            Use automatic model binding
+        </label>
+    </div>
+
+    <button type="submit">Submit</button>
+</form>

@@ -1,0 +1,19 @@
+﻿@model jtaylor_lab7.Models.PersonInfo
+
+@{
+    ViewData["Title"] = "Person Info - Results";
+}
+
+<h1>Submitted Person Information</h1>
+
+<p><strong>Binding mode:</strong> @ViewBag.BindingMode</p>
+
+<ul>
+    <li><strong>Name:</strong> @Model.Name</li>
+    <li><strong>Age:</strong> @Model.Age</li>
+    <li><strong>Birth Date:</strong> @Model.BirthDate.ToShortDateString()</li>
+</ul>
+
+<p>
+    <a asp-controller="Info" asp-action="Index">Back to form</a>
+</p>
